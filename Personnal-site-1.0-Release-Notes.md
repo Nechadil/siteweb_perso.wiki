@@ -1,0 +1,1 @@
+A static site with pure HTML/CSS.
